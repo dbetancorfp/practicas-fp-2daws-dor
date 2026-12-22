@@ -10,5 +10,5 @@
    
 ??? abstract "UT2 - Uso de estilos · 2 actividad"
  
- 	- [UT2-A1 - Hojas de estilo de estilo del Café Central](practicas/ut2-uso-de-estilos/ut02te01-hojas-de-estilo-del-cafe-central-y-sass.md)· [Descargar PDF](practicas/ut2-uso-de-estilos/ut02te01-hojas-de-estilo-del-cafe-central-y-sass.pdf)
- 	- [UT2-A2 - Café Central responsive con framework SASS](practicas/ut2-uso-de-estilos/ut02te02-cafe-central-responsive-con-tailwind-css.md)· [Descargar PDF](practicas/ut2-uso-de-estilos/ut02te02-cafe-central-responsive-con-tailwind-css.pdf)
+ 	- [UT2-A1 - Hojas de estilo de estilo del Café Central y SASS](practicas/ut2-uso-de-estilos/ut02te01-hojas-de-estilo-del-cafe-central-y-sass.md)· [Descargar PDF](practicas/ut2-uso-de-estilos/ut02te01-hojas-de-estilo-del-cafe-central-y-sass.pdf)
+ 	- [UT2-A2 - Café Central responsive con Tailwind CSS](practicas/ut2-uso-de-estilos/ut02te02-cafe-central-responsive-con-tailwind-css.md)· [Descargar PDF](practicas/ut2-uso-de-estilos/ut02te02-cafe-central-responsive-con-tailwind-css.pdf)
